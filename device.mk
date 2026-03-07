@@ -24,3 +24,13 @@ PRODUCT_COPY_FILES += \
 # Display
 TARGET_SCREEN_HEIGHT := 1480
 TARGET_SCREEN_WIDTH := 720
+
+# Android 13 specific packages
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint-service \
+    android.hardware.power.stats-service \
+    android.hardware.wifi@1.0-service
+
+# VNDK (Vendor Native Development Kit) for Android 13
+PRODUCT_PACKAGES += \
+    vndk-sp

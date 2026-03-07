@@ -1,3 +1,2 @@
-# TWRP_A6LTE
-TWRP Device Tree for Samsung Galaxy A6 2018 (SM-A600G).
-Work In Progress.
+# SamsungA6_custom13Android
+13 Android for Samsung A6 2018
